@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <!-- Navbar -->
+<nav>
+    <ul class="navbar-list">
+        <li class="logo">
+            <a href="#">KYLKANS</a>
+        </li>
+       
+        <nav>
+            <ul class="navbar-list">
+                <li class="logo">
+                    <a href="#">KYLKANS</a>
+                </li>
+               
+                <li class="navbar-item">
+                    <a href="#" id="home-button" class="navbar-link">Home</a>
+                </li>
+                <li class="navbar-item">
+                    <a href="#best-sellers" class="navbar-link">Collections</a>
+                </li>
+                <li class="navbar-item">
+                    <a href="#shop" class="navbar-link">Shop</a>
+                </li>       
+                <li class="navbar-item">
+                    <a href="#testimonials" class="navbar-link">Testimonials</a> <!-- Menu baru Testimonials -->
+                </li>         
+                <li class="navbar-item">
+                    <a href="#contact" class="navbar-link">Contact</a>
+                </li>      
+                <li class="navbar-image account-iconn">
+                    <a href="cart.html">
+                        <img src="/images/shopping-cart.png" alt="Cart" id="cart-icon"> <!-- Navbar dengan ikon keranjang -->
+                        <span id="cart-count">0</span>
+                    </a>
+                </li>
+                
+            </ul>
+        </nav>
+        
+       
+
+        
+        
+       </ul>
+    </nav>
+<!-- End Navbar -->
+ <!-- Header -->
+<header>
+    <div class="video-container">
+        <video autoplay loop muted playsinline>
+          <source src="/images/bckgr.mp4" type="video/mp4">
+        </video>
+      </div>
+    <div class="container header__container">
+        <div class="header__content">
+            <h1 class="header__title">Shine Brighter with Kylkans</h1>
+            <p class="header__text">Discover the latest cosmetics and fragrances to enhance your beauty</p>
+            <a href="#shop" class="btn_mulai">⬇ Shop Now</a>
+        </div>
+    </div>
+    </header>
+
+    <!-- Best sellers section -->
+     <!-- Produk -->
+     <div id="best-sellers"></div>
+    <section class="best-sellers">
+        <h2 class="section-title" data-aos="fade-up">Best sellers</h2>
+        <div class="product-container">
+            <div class="product" data-aos="fade-up" data-aos-delay="100">
+                <img src="/images/product1.jpg" alt="Product 1">
+                <h3>Supple Kiss Lip Glaze</h3>
+                <p>$25.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product" data-aos="fade-up" data-aos-delay="200">
+                <img src="images/product2.jpg" alt="Product 2">
+                <h3>Power Plush Longwear Foundation</h3>
+                <p>$19.99</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product" data-aos="fade-up" data-aos-delay="300">
+                <img src="images/product3.jpg" alt="Product 3">
+                <h3>Cosmic  Eau de Parfum</h3>
+                <p>$18.50</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+<!-- Filter Buttons -->
+<div class="filter-buttons">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="lips">Lips</button>
+    <button class="filter-btn" data-category="face">Face</button>
+    <button class="filter-btn" data-category="eyebrows">Eyebrows</button>
+    <button class="filter-btn" data-category="eyes">Eyes</button>
+</div>
+
+<!-- Product Grid -->
+<section class="shop-products" id="shop">
+    <div class="product" data-category="face">
+        <img src="images/produk4.jpg" alt="Lip Gloss">
+        <h3> meet there
+            Powder Blush Stick</h3>
+        <p>$14.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="face">
+        <img src="images/produk5.jpg" alt="BB Cream">
+        <h3>mellow Lip & Cheek Glow Balm </h3>
+        <p>$22.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="eyes">
+        <img src="images/produk6.jpg" alt="Eyes">
+        <h3>Wisp Lash Mascara
+            length + lift</h3>
+        <p>$16.50</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="face">
+        <img src="images/produk7.jpg" alt="Eyeliner">
+        <h3>haute pink
+            Lip & Cheek Glow Balm</h3>
+        <p>$13.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="eyebrows">
+        <img src="images/produk8.jpg" alt="Lip Stain">
+        <h3>cool brown
+            Kybrow Pencil</h3>
+        <p>$17.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="face">
+        <img src="images/produk9.jpg" alt="Face Powder">
+        <h3>medium matte
+            Kybrow Highlighter</h3>
+        <p>$19.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="face">
+        <img src="images/produk10.jpg" alt="Brow Pomade">
+        <h3>Favorites Glow Balm Trio</h3>
+        <p>$18.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="face">
+        <img src="images/produk11.jpg" alt="Eyeshadow Palette">
+        <h3>Natural Blur Powder Foundation & Power Plush Concealer Duo
+            conceal + blur</h3>
+        <p>$29.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="eyes">
+        <img src="images/produk12.jpg" alt="Lip Balm">
+        <h3>Kylash Volume Mascara
+            VOLUME + LIFT</h3>
+        <p>$8.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="face">
+        <img src="images/produk13.jpg" alt="Highlighter">
+        <h3>Natural Blur Powder Foundation</h3>
+        <p>$21.50</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="face">
+        <img src="images/produk14.jpg" alt="Brow Kit">
+        <h3>Setting Spray</h3>
+        <p>$27.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="face">
+        <img src="images/produk15.jpg" alt="Mascara">
+        <h3>pink me up
+            Lip & Cheek Glow Balm</h3>
+        <p>$15.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="lips">
+        <img src="images/produk16.jpg" alt="Lip Plumper">
+        <h3>Ultra Shine Lip Plumper</h3>
+        <p>$19.50</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="face">
+        <img src="images/produk17.jpg" alt="Foundation">
+        <h3>Skin Tint Blurring Elixir</h3>
+        <p>$24.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="face">
+        <img src="images/produk18.jpg" alt="Micro Brow Pencil">
+        <h3>4.5 Power Plush Longwear Concealer</h3>
+        <p>$14.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="face">
+        <img src="images/produk19.jpg" alt="Eyelash Curler">
+        <h3>4.5C
+            Power Plush Longwear Foundationr</h3>
+        <p>$12.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="lips">
+        <img src="images/produk20.jpg" alt="Lip Liner">
+        <h3>candy k High Gloss and Liner Duo</h3>
+        <p>$10.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="eyes">
+        <img src="images/WetShimmerQuad_Stylized.jpg" alt="Lip Liner">
+        <h3>Wet Shimmer Quad</h3>
+        <p>$10.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="lips">
+        <img src="images/lipptin.jpg" alt="Lip Liner">
+        <h3>Lip & Cheek Blush Tint</h3>
+        <p>$17.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="lips">
+        <img src="images/lipstik1.jpg" alt="Lip Liner">
+        <h3>Lipstick/h3>
+        <p>$17.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product" data-category="eyes">
+        <img src="images/liquid eyeshadow.jpg" alt="Lip Liner">
+        <h3>liquid eyeshadow</h3>
+        <p>$19.99</p>
+        <button class="add-to-cart">Add to Cart</button>
+    </div>
+</section>
+
+<section id="testimonials" class="testimonials">
+    <h2>Let's see what our customers think</h2>
+    <div class="testimonials-container">
+        <div class="testimonial">
+            <blockquote>
+                "Kylkans Foundation is a game-changer! The texture is lightweight yet provides perfect coverage without feeling heavy. My skin looks flawless all day long!"
+            </blockquote>
+            <div class="customer-info">
+                <img src="images/customer1.jpg" alt="Olivia D.">
+                <p>Olivia D.</p>
+            </div>
+        </div>
+        <div class="testimonial">
+            <blockquote>
+                "I’m in love with Kylkans Matte Lipstick! The color lasts all day, doesn’t dry out my lips, and feels super comfortable. Perfect for any occasion!"
+            </blockquote>
+            <div class="customer-info">
+                <img src="images/customer2.jpg" alt="Sophia M.">
+                <p>Sophia M.</p>
+            </div>
+        </div>
+        <div class="testimonial">
+            <blockquote>
+                "Kylkans Highlighter gives a natural yet luxurious glow! Every time I wear it, I get so many compliments. A must-try product!"
+            </blockquote>
+            <div class="customer-info">
+                <img src="images/customer3.jpg" alt="Emma R.">
+                <p>Emma R.</p>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const products = document.querySelectorAll(".product");
+
+        filterButtons.forEach(button => {
+            button.addEventListener("click", function () {
+                const category = this.getAttribute("data-category");
+                
+                filterButtons.forEach(btn => btn.classList.remove("active"));
+                this.classList.add("active");
+
+                products.forEach(product => {
+                    if (category === "all" || product.getAttribute("data-category") === category) {
+                        product.style.display = "block";
+                    } else {
+                        product.style.display = "none";
+                    }
+                });
+            });
+        });
+    });
+ src="script.js"
+
+ 
+ </script>
+ <!-- Contact Section -->
+<section id="contact" class="contact-section">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Contact Us</h2>
+        <p class="section-description" data-aos="fade-up">We'd love to hear from you! If you have any questions or inquiries, feel free to reach out to us using the form below.</p>
+        <div class="contact-form-container" data-aos="fade-up" data-aos-delay="100">
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required placeholder="Write your message here"></textarea>
+                </div>
+                
+                <button type="submit" class="btn-submit" id="sendMessageButton">Send Message</button>
+
+            </form>
+        </div>
+
+        <div class="contact-info">
+            <div class="contact-info-item">
+                <h3>Our Office</h3>
+                <p>123 Beauty Lane, New York, NY 10001</p>
+            </div>
+            <div class="contact-info-item">
+                <h3>Phone</h3>
+                <p>+1 234 567 890</p>
+            </div>
+            <div class="contact-info-item">
+                <h3>Email</h3>
+                <p>info@kylkans.com</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End Contact Section -->
+
+<script src="script.js"></script>
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const formInputs = document.querySelectorAll("input, textarea");
+        const sendMessageButton = document.getElementById("sendMessageButton");
+
+        // Cek apakah ada data tersimpan dan isi ulang form
+        formInputs.forEach(input => {
+            const savedData = localStorage.getItem(input.id);
+            if (savedData) {
+                input.value = savedData;
+            }
+
+            // Simpan data saat pengguna mengetik
+            input.addEventListener("input", function () {
+                localStorage.setItem(input.id, input.value);
+            });
+        });
+
+        // Tombol "Send Message" untuk menampilkan alert
+        sendMessageButton.addEventListener("click", function (event) {
+            event.preventDefault(); // Hindari submit default
+            alert("DATA MU SUDAH DI SIMPAN");
+        });
+    });
+</script>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2025 KYLKANS | All Rights Reserved</p>
+</footer>
